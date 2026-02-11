@@ -1,0 +1,17 @@
+./PROJECT_STRUCTURE.txt
+./QUICKSTART.md
+./README.md
+./index.html
+./package.json
+./postcss.config.js
+./src/App.jsx
+./src/components/BookCard.jsx
+./src/components/Navbar.jsx
+./src/data/books.js
+./src/index.css
+./src/main.jsx
+./src/pages/About.jsx
+./src/pages/Books.jsx
+./src/pages/Home.jsx
+./tailwind.config.js
+./vite.config.js
